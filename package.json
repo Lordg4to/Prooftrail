@@ -1,0 +1,15 @@
+{
+  "name": "prooftrail",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rutas de práctica de análisis de datos con clasificación local de habilidades en español e inglés.",
+  "scripts": {
+    "start": "node serve.cjs",
+    "test": "node --test tests/core.test.cjs tests/pico.test.cjs tests/trail.test.cjs",
+    "evaluate": "node ml/evaluate.cjs",
+    "train": "python ml/train.py",
+    "offline": "node tools/offline.cjs"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {}
+}

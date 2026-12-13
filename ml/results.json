@@ -1,0 +1,294 @@
+{
+  "training": 188,
+  "holdout": {
+    "n": 54,
+    "correct": 49,
+    "accuracy": 0.9074074074074074,
+    "macroF1": 0.909129759129759,
+    "counts": [
+      {
+        "class": "ab",
+        "correct": 6,
+        "actual": 6,
+        "predicted": 6,
+        "f1": 1
+      },
+      {
+        "class": "clean",
+        "correct": 5,
+        "actual": 6,
+        "predicted": 5,
+        "f1": 0.9090909090909091
+      },
+      {
+        "class": "funnel",
+        "correct": 6,
+        "actual": 6,
+        "predicted": 6,
+        "f1": 1
+      },
+      {
+        "class": "metrics",
+        "correct": 4,
+        "actual": 6,
+        "predicted": 4,
+        "f1": 0.8
+      },
+      {
+        "class": "other",
+        "correct": 6,
+        "actual": 6,
+        "predicted": 10,
+        "f1": 0.75
+      },
+      {
+        "class": "sheets",
+        "correct": 6,
+        "actual": 6,
+        "predicted": 6,
+        "f1": 1
+      },
+      {
+        "class": "sql",
+        "correct": 4,
+        "actual": 6,
+        "predicted": 4,
+        "f1": 0.8
+      },
+      {
+        "class": "stats",
+        "correct": 6,
+        "actual": 6,
+        "predicted": 7,
+        "f1": 0.9230769230769231
+      },
+      {
+        "class": "viz",
+        "correct": 6,
+        "actual": 6,
+        "predicted": 6,
+        "f1": 1
+      }
+    ],
+    "errors": [
+      {
+        "text": "SQL for analytics",
+        "label": "sql",
+        "guess": "stats"
+      },
+      {
+        "text": "Vinculé datos de clientes con pedidos",
+        "label": "sql",
+        "guess": "other"
+      },
+      {
+        "text": "Revisé errores de escritura",
+        "label": "clean",
+        "guess": "other"
+      },
+      {
+        "text": "Reported KPIs for leadership",
+        "label": "metrics",
+        "guess": "other"
+      },
+      {
+        "text": "Determiné la variación de ingresos",
+        "label": "metrics",
+        "guess": "other"
+      }
+    ]
+  },
+  "keywordBaseline": {
+    "n": 54,
+    "correct": 30,
+    "accuracy": 0.5555555555555556,
+    "macroF1": 0.6134038800705467,
+    "counts": [
+      {
+        "class": "ab",
+        "correct": 3,
+        "actual": 6,
+        "predicted": 3,
+        "f1": 0.6666666666666666
+      },
+      {
+        "class": "clean",
+        "correct": 4,
+        "actual": 6,
+        "predicted": 4,
+        "f1": 0.8
+      },
+      {
+        "class": "funnel",
+        "correct": 2,
+        "actual": 6,
+        "predicted": 2,
+        "f1": 0.5
+      },
+      {
+        "class": "metrics",
+        "correct": 4,
+        "actual": 6,
+        "predicted": 4,
+        "f1": 0.8
+      },
+      {
+        "class": "other",
+        "correct": 6,
+        "actual": 6,
+        "predicted": 29,
+        "f1": 0.34285714285714286
+      },
+      {
+        "class": "sheets",
+        "correct": 3,
+        "actual": 6,
+        "predicted": 3,
+        "f1": 0.6666666666666666
+      },
+      {
+        "class": "sql",
+        "correct": 2,
+        "actual": 6,
+        "predicted": 2,
+        "f1": 0.5
+      },
+      {
+        "class": "stats",
+        "correct": 2,
+        "actual": 6,
+        "predicted": 3,
+        "f1": 0.4444444444444444
+      },
+      {
+        "class": "viz",
+        "correct": 4,
+        "actual": 6,
+        "predicted": 4,
+        "f1": 0.8
+      }
+    ],
+    "errors": [
+      {
+        "text": "Combined two tables using a foreign key",
+        "label": "sql",
+        "guess": "other"
+      },
+      {
+        "text": "Matched records with MySQL queries",
+        "label": "sql",
+        "guess": "other"
+      },
+      {
+        "text": "Relacioné tablas mediante una clave",
+        "label": "sql",
+        "guess": "stats"
+      },
+      {
+        "text": "Vinculé datos de clientes con pedidos",
+        "label": "sql",
+        "guess": "other"
+      },
+      {
+        "text": "Imputed missing ages",
+        "label": "clean",
+        "guess": "other"
+      },
+      {
+        "text": "Revisé errores de escritura",
+        "label": "clean",
+        "guess": "other"
+      },
+      {
+        "text": "Pivot tables for inventory",
+        "label": "sheets",
+        "guess": "other"
+      },
+      {
+        "text": "Construí tablas dinámicas de inventario",
+        "label": "sheets",
+        "guess": "other"
+      },
+      {
+        "text": "Vinculé celdas con fórmulas",
+        "label": "sheets",
+        "guess": "other"
+      },
+      {
+        "text": "Hice paneles en Looker Studio",
+        "label": "viz",
+        "guess": "other"
+      },
+      {
+        "text": "Mostré tendencias con líneas",
+        "label": "viz",
+        "guess": "other"
+      },
+      {
+        "text": "Explored skew and outliers",
+        "label": "stats",
+        "guess": "other"
+      },
+      {
+        "text": "Compared sample variance",
+        "label": "stats",
+        "guess": "other"
+      },
+      {
+        "text": "Hallé percentiles de edad",
+        "label": "stats",
+        "guess": "other"
+      },
+      {
+        "text": "Calculé el promedio de visitas",
+        "label": "stats",
+        "guess": "other"
+      },
+      {
+        "text": "Monitored gross profit margin",
+        "label": "metrics",
+        "guess": "other"
+      },
+      {
+        "text": "Medición del crecimiento de ventas",
+        "label": "metrics",
+        "guess": "other"
+      },
+      {
+        "text": "Assigned participants to treatment or control",
+        "label": "ab",
+        "guess": "other"
+      },
+      {
+        "text": "Comparé variantes de registro",
+        "label": "ab",
+        "guess": "other"
+      },
+      {
+        "text": "Separé grupos al azar",
+        "label": "ab",
+        "guess": "other"
+      },
+      {
+        "text": "Analyzed weekly retention",
+        "label": "funnel",
+        "guess": "other"
+      },
+      {
+        "text": "Tracked cart abandonment rates",
+        "label": "funnel",
+        "guess": "other"
+      },
+      {
+        "text": "Calculé abandono por etapa",
+        "label": "funnel",
+        "guess": "other"
+      },
+      {
+        "text": "Retención mensual de usuarios",
+        "label": "funnel",
+        "guess": "other"
+      }
+    ]
+  }
+}

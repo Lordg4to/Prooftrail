@@ -1,0 +1,57 @@
+[
+  {
+    "phrase": "SQL joins",
+    "top_score": 0.9654565630715021,
+    "top_label": "sql"
+  },
+  {
+    "phrase": "Calcul\u00e9 el promedio de visitas",
+    "top_score": 0.40165802979730286,
+    "top_label": "stats"
+  },
+  {
+    "phrase": "Hojas de c\u00e1lculo",
+    "top_score": 0.9626701519540053,
+    "top_label": "sheets"
+  },
+  {
+    "phrase": "Interactive dashboards in Power BI",
+    "top_score": 0.9850585585594657,
+    "top_label": "viz"
+  },
+  {
+    "phrase": "gestion\u00e9 eventos",
+    "top_score": 0.5710032760148382,
+    "top_label": "other"
+  },
+  {
+    "phrase": "A/B testing",
+    "top_score": 0.9344550736736604,
+    "top_label": "ab"
+  },
+  {
+    "phrase": "conversion funnel",
+    "top_score": 0.9894410359131224,
+    "top_label": "funnel"
+  },
+  {
+    "phrase": "Med\u00ed el crecimiento mensual",
+    "top_score": 0.9212249705813687,
+    "top_label": "metrics"
+  },
+  {
+    "phrase": "Limpi\u00e9 registros repetidos",
+    "top_score": 0.9383488243617962,
+    "top_label": "clean"
+  },
+  {
+    "phrase": "unfamiliarxyz",
+    "top_score": 0.26060509314328,
+    "top_label": "other"
+  },
+  {
+    "phrase": "COMPAR\u00c9 CLIENTES CON PEDIDOS",
+    "top_score": 0.4532315293984936,
+    "top_label": "sql"
+  }
+]

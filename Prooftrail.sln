@@ -1,0 +1,85 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Proyecto", "Proyecto", "{2FC591B3-6FE0-545D-9E36-613D3EC821E7}"
+	ProjectSection(SolutionItems) = preProject
+		.env.example = .env.example
+		.gitattributes = .gitattributes
+		.gitignore = .gitignore
+		Prooftrail.code-workspace = Prooftrail.code-workspace
+		README.md = README.md
+		package.json = package.json
+		serve.cjs = serve.cjs
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "web", "web", "{CF5CE2F5-36D8-5CEA-ACB4-5DC26F810F12}"
+	ProjectSection(SolutionItems) = preProject
+		web\app.js = web\app.js
+		web\classifier.js = web\classifier.js
+		web\engine.js = web\engine.js
+		web\experience.css = web\experience.css
+		web\guide.js = web\guide.js
+		web\index.html = web\index.html
+		web\pico.js = web\pico.js
+		web\style.css = web\style.css
+		web\trail.js = web\trail.js
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "assets", "assets", "{2568E630-5EF0-57DB-AF90-0206262D4CF9}"
+	ProjectSection(SolutionItems) = preProject
+		web\assets\DMSans_400Regular.ttf = web\assets\DMSans_400Regular.ttf
+		web\assets\DMSans_700Bold.ttf = web\assets\DMSans_700Bold.ttf
+		web\assets\OFL.txt = web\assets\OFL.txt
+		web\assets\mark.svg = web\assets\mark.svg
+		web\assets\pico.png = web\assets\pico.png
+		web\assets\summit.png = web\assets\summit.png
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ml", "ml", "{4CEC7423-8EF4-5F01-935D-B14BEEFBC5D5}"
+	ProjectSection(SolutionItems) = preProject
+		ml\challenge.txt = ml\challenge.txt
+		ml\corpus.txt = ml\corpus.txt
+		ml\evaluate.cjs = ml\evaluate.cjs
+		ml\parity.json = ml\parity.json
+		ml\requirements.txt = ml\requirements.txt
+		ml\results.json = ml\results.json
+		ml\train.py = ml\train.py
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{E7E2E171-9919-5042-B51C-37E2D2D4E8FC}"
+	ProjectSection(SolutionItems) = preProject
+		tests\core.test.cjs = tests\core.test.cjs
+		tests\pico.test.cjs = tests\pico.test.cjs
+		tests\trail.test.cjs = tests\trail.test.cjs
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tools", "tools", "{94514382-BAB7-58CA-9E47-30A7DBEB1922}"
+	ProjectSection(SolutionItems) = preProject
+		tools\offline.cjs = tools\offline.cjs
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "docs", "docs", "{1A8C3CDE-83FB-5E1C-A08C-9D9F6997969B}"
+	ProjectSection(SolutionItems) = preProject
+		docs\cover.svg = docs\cover.svg
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "VS Code", "VS Code", "{05EAFFC4-E8BE-5EC1-A3AD-BA70D12EFB93}"
+	ProjectSection(SolutionItems) = preProject
+		.vscode\launch.json = .vscode\launch.json
+		.vscode\tasks.json = .vscode\tasks.json
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "GitHub Actions", "GitHub Actions", "{11018F37-0C40-58F9-907A-7261EB8298E1}"
+	ProjectSection(SolutionItems) = preProject
+		.github\workflows\test.yml = .github\workflows\test.yml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{2568E630-5EF0-57DB-AF90-0206262D4CF9} = {CF5CE2F5-36D8-5CEA-ACB4-5DC26F810F12}
+	EndGlobalSection
+EndGlobal

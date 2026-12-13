@@ -1,0 +1,15 @@
+{
+  "folders": [
+    { "name": "Prooftrail", "path": "." }
+  ],
+  "settings": {
+    "files.encoding": "utf8",
+    "editor.wordWrap": "on",
+    "editor.tabSize": 2,
+    "editor.insertSpaces": true,
+    "[python]": { "editor.tabSize": 4 },
+    "files.exclude": {
+      "**/__pycache__": true
+    }
+  }
+}

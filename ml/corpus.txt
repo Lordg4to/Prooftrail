@@ -1,0 +1,197 @@
+[sql]
+SQL
+SQL joins
+I query databases with SQL
+Consulté bases de datos con SQL
+Merged tables on a shared key
+Left join between customers and orders
+Wrote database queries
+Combiné tablas con una clave común
+Uní dos tablas por identificador
+Joined records in PostgreSQL
+Linked customer records to sales
+Consultas en MySQL
+Relaciones entre tablas de datos
+Crucé pedidos con el catálogo de clientes
+Finding missing rows with a left outer join
+Consultas relacionales y claves foráneas
+Inner join using customer ID
+Escribí consultas para unir registros
+Conecté tablas por código de usuario
+Relational database queries in SQLite
+[clean]
+Data cleaning
+Limpieza de datos
+Removed duplicate customer records
+Cleaned data by removing duplicate entries
+Fixing missing values before importing
+Standardized inconsistent names
+I validated messy datasets
+Deduplicated transaction logs
+Normalizing whitespace and casing
+Quality checks for null values
+Resolví valores faltantes y nulos
+Eliminé duplicados de una base
+Corregí nombres inconsistentes
+Validé la calidad de los registros
+Depuración de datos
+Detecté filas repetidas
+Normalicé textos y espacios
+Limpié un archivo de clientes
+Unifiqué formatos de fecha
+Checked data quality and fixed typos
+[sheets]
+Excel
+Hojas de cálculo
+Spreadsheets
+Created pivot tables in Excel
+Used spreadsheet formulas for monthly reports
+Google Sheets
+VLOOKUP formulas in spreadsheets
+Built a workbook with SUMIF
+Calculated totals using cell references
+I work with pivot tables
+Created dynamic Excel formulas
+Tablas dinámicas para reportes semanales
+Fórmulas de Google Sheets
+Usé BUSCARV en hojas de cálculo
+Calculé totales mediante SUMAR.SI
+Funciones y referencias de celdas
+Consolidé hojas en un libro
+Hice reportes en Excel
+Uso de tablas dinámicas
+Built a budget with cell formulas
+[viz]
+Data visualization
+Visualización de datos
+Power BI
+Tableau
+Designed dashboards for management
+Visualized monthly sales trends
+Created charts to explain results
+Plotted a line graph in Tableau
+Reported findings using visual dashboards
+Built a bar chart
+Gráficos de barras y líneas
+Diseñé paneles de control
+Visualicé tendencias en gráficos
+Construí un tablero de indicadores
+Presenté resultados con gráficos
+Diseño de dashboards en Power BI
+Comparé categorías en un gráfico
+Paneles interactivos en Looker Studio
+Charts and graphs
+Interactive reporting in Looker Studio
+[stats]
+Statistics
+Estadística
+Calculated the median and mean
+Descriptive statistics
+Measured variance in daily traffic
+Outlier analysis using percentiles
+Checked distributions for skew
+Compared average and median costs
+Calculated standard deviation
+Summarized a sample distribution
+Estadística descriptiva
+Calculé la mediana y el promedio
+Analicé la dispersión de la muestra
+Identifiqué valores atípicos
+Hallé la desviación estándar
+Medí la varianza
+Distribuciones y percentiles
+Analicé promedios de ventas
+Mean and standard deviation
+Media y mediana
+[metrics]
+Business metrics
+Métricas de negocio
+Tracked revenue KPIs
+Monitored monthly growth rates
+Calculated profit margins
+Measured revenue growth
+Defined key performance indicators
+Unit economics and margins
+Computed percentage change in sales
+Tracked monthly recurring revenue
+Calculé el margen de ganancia
+Medí el crecimiento mensual
+Definí indicadores clave de rendimiento
+Monitoreo de KPI comerciales
+Ingresos recurrentes del negocio
+Calculé la variación porcentual
+Analicé la rentabilidad de productos
+Sales growth and profitability
+Seguimiento de KPIs
+Revenue and margin analysis
+[ab]
+A/B testing
+Pruebas A/B
+Experiment design
+Diseño de experimentos
+Randomized users into control groups
+Ran a split test for checkout
+Controlled trials of two variants
+Tested two versions of a landing page
+Measured treatment effects
+Compared a control group with a variant
+Asigné usuarios al azar
+Comparé dos versiones de una página
+Organicé pruebas de variantes
+Comparación de grupos de control y tratamiento
+Realicé experimentos aleatorios
+Diseñé una prueba controlada
+Evalué una variante contra el control
+Random assignment to test groups
+Experiments with randomized variants
+A/B tests on signup flows
+[funnel]
+Conversion funnels
+Embudo de conversión
+Analyzed user drop off
+Tracked checkout conversion
+Mapped steps from visit to purchase
+Calculated funnel abandonment
+Measured retention by cohort
+Studied signup journeys
+Tracked activation and churn
+Evaluated the engagement funnel
+Analicé pérdidas en el embudo
+Calculé la tasa de conversión
+Medí retención por cohortes
+Modelé el recorrido de usuarios
+Abandono del carrito
+Estudié las etapas de compra
+Medición de altas y bajas de suscriptores
+Conversión de visitas a compras
+Cohort analysis and customer retention
+User activation and dropoff
+[other]
+Project coordination
+Organized a team meeting
+Customer service
+Contact information
+Fluent in English and Spanish
+Bachelor of engineering
+Managed a small business
+I have no work experience
+I like learning new things
+Supervised employees
+Operations intern
+Volunteer tutor
+Programmed a mobile application
+Built a website
+Interés por aprender
+Trabajo en equipo
+Egresado de administración
+Atención al cliente
+Habilidades de comunicación
+Mi primera práctica profesional
+Desarrollo de aplicaciones
+Gestión de proyectos
+Coordinación de eventos
+Asesor de ventas
+Estudiante de ingeniería
+Educación universitaria
+Lideré un grupo de trabajo
+Hablo inglés y español

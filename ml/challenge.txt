@@ -1,0 +1,63 @@
+[sql]
+Combined two tables using a foreign key
+SQL for analytics
+Matched records with MySQL queries
+Relacioné tablas mediante una clave
+Armé consultas SQL para ventas
+Vinculé datos de clientes con pedidos
+[clean]
+Dropped duplicate rows
+Cleaned hundreds of inconsistent labels
+Imputed missing ages
+Quité duplicados al importar
+Limpié registros con valores nulos
+Revisé errores de escritura
+[sheets]
+Pivot tables for inventory
+Summed expenses in Google Sheets
+Wrote complex Excel functions
+Manejo de Excel avanzado
+Construí tablas dinámicas de inventario
+Vinculé celdas con fórmulas
+[viz]
+I shared a Tableau dashboard
+Bar charts for regional results
+Created a Power BI report
+Armé un gráfico de columnas
+Hice paneles en Looker Studio
+Mostré tendencias con líneas
+[stats]
+Estimated the median salary
+Explored skew and outliers
+Compared sample variance
+Hallé percentiles de edad
+Obtuve la media y la desviación
+Calculé el promedio de visitas
+[metrics]
+Tracked our revenue increase
+Monitored gross profit margin
+Reported KPIs for leadership
+KPI de ventas mensuales
+Determiné la variación de ingresos
+Medición del crecimiento de ventas
+[ab]
+Conducted an A/B test
+Assigned participants to treatment or control
+Ran randomized experiments
+Hice una prueba A/B
+Comparé variantes de registro
+Separé grupos al azar
+[funnel]
+Optimized a conversion funnel
+Analyzed weekly retention
+Tracked cart abandonment rates
+Calculé abandono por etapa
+Retención mensual de usuarios
+Analicé la conversión del registro
+[other]
+Helped organize local events
+Intermediate English
+Built a scheduling app
+Organicé un evento de bienvenida
+Recepcionista de hotel
+Estudio administración internacional
