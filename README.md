@@ -155,10 +155,3 @@ Run these commands from the project root with Node.js 18 or later.
 | `npm run offline` | Builds `Prooftrail_App.html` with the images, fonts, styles, scripts and model embedded in one file. |
 
 Edit the original files in `web`. Run `npm run offline` again whenever you want a portable copy of your latest changes.
-
-## Credits
-
-Generative AI assisted with the design, code, illustrations, synthetic data, documentation and tests. DM Sans is distributed under the [SIL Open Font License](web/assets/OFL.txt).
-
-[Back to top](#prooftrail)
-
